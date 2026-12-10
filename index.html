@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit impreso Colombia · Carpeta, fichas, folleto y tarjeta</title>
+<meta name="description" content="Cómo funciona el material impreso para Colombia: carpeta con bolsillo, fichas por programa, folleto JTE y tarjeta.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kit impreso Colombia · Carpeta, fichas, folleto y tarjeta">
+<meta property="og:description" content="Cómo funciona el material impreso para Colombia, pieza por pieza.">
+<meta property="og:image" content="https://almacenamiento982-blip.github.io/colombia-kit-impreso/img/og.jpg">
+<meta property="og:url" content="https://almacenamiento982-blip.github.io/colombia-kit-impreso/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face { font-family: JF; src: url(fonts/JuventusFans-Bold.otf); font-weight: 700; font-display: swap; }
+@font-face { font-family: Inter; src: url(fonts/Inter-Regular.ttf); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url(fonts/Inter-Medium.ttf); font-weight: 500; font-display: swap; }
+@font-face { font-family: Inter; src: url(fonts/Inter-SemiBold.ttf); font-weight: 600; font-display: swap; }
+:root { --oro: #C9A34E; --negro: #0B0B0C; --n2: #151517; --n3: #1E1E21; --txt: #E9E6DF; --gris: #9A978F; --crema: #F1EDE4; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; background: var(--negro); color: var(--txt); font-family: Inter, system-ui, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--oro); }
+.jf { font-family: JF; font-weight: 700; text-transform: uppercase; line-height: .95; letter-spacing: .01em; }
+.it { display: inline-block; transform: skewX(-11deg); color: var(--oro); }
+.ceja { font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: var(--oro); font-weight: 600; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+header.top { position: sticky; top: 0; z-index: 20; background: rgba(11,11,12,.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(201,163,78,.25); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; gap: 16px; }
+header.top b { font-family: JF; font-size: 20px; letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
+header.top nav { display: flex; gap: 18px; overflow-x: auto; }
+header.top nav a { color: var(--txt); text-decoration: none; font-size: 13px; white-space: nowrap; opacity: .8; }
+header.top nav a:hover { color: var(--oro); opacity: 1; }
+.hero { padding: 70px 0 40px; }
+.hero h1 { font-size: clamp(44px, 7vw, 86px); margin: 14px 0 18px; }
+.hero p { max-width: 760px; font-size: 18px; color: #cfcbc2; }
+section { padding: 64px 0; border-top: 1px solid rgba(255,255,255,.07); }
+section h2 { font-size: clamp(34px, 4.6vw, 54px); margin: 10px 0 14px; }
+section .lead { max-width: 780px; color: #cfcbc2; font-size: 17px; }
+.num { font-family: JF; color: var(--oro); font-size: 22px; margin-right: 8px; }
+
+/* kit de un vistazo */
+.kit { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 30px; }
+.kit a { background: var(--n2); border: 1px solid rgba(255,255,255,.08); text-decoration: none; color: var(--txt); padding: 14px; transition: border-color .2s, transform .2s; display: flex; flex-direction: column; }
+.kit a:hover { border-color: var(--oro); transform: translateY(-3px); }
+.kit .mini { height: 210px; display: flex; align-items: center; justify-content: center; background: var(--n3); margin-bottom: 12px; overflow: hidden; }
+.kit .mini img { max-height: 190px; max-width: 92%; box-shadow: 0 6px 18px rgba(0,0,0,.5); }
+.kit b { font-family: JF; font-size: 22px; text-transform: uppercase; line-height: 1; }
+.kit small { display: block; color: var(--oro); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; margin: 6px 0 6px; font-weight: 600; }
+.kit span { font-size: 14px; color: #bdb9b0; }
+.flujo { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 28px; font-size: 14px; color: #cfcbc2; }
+.flujo span { background: var(--n2); border: 1px solid rgba(201,163,78,.35); padding: 8px 14px; }
+.flujo i { color: var(--oro); font-style: normal; }
+
+/* carpeta 3D */
+.escena { margin: 40px auto 10px; display: flex; flex-direction: column; align-items: center; }
+.libro { --w: min(40vw, 380px); --h: calc(var(--w) * 4 / 3); position: relative; width: calc(var(--w) * 2); height: var(--h); perspective: 2600px;
+   transform: translateX(calc(var(--w) * -0.5)); transition: transform 1.3s cubic-bezier(.6,.05,.25,1); }
+.libro.abierto { transform: translateX(0); }
+.libro .base, .libro .tapa { position: absolute; left: var(--w); top: 0; width: var(--w); height: var(--h); }
+.libro .base { background: #000 center/cover; box-shadow: 0 30px 60px rgba(0,0,0,.65); }
+.libro .tapa { transform-origin: left center; transform-style: preserve-3d; transition: transform 1.3s cubic-bezier(.6,.05,.25,1); z-index: 2; }
+.libro.abierto .tapa { transform: rotateY(-180deg); }
+.tapa .cara { position: absolute; inset: 0; background: center/cover; backface-visibility: hidden; -webkit-backface-visibility: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.6); }
+.tapa .dorso { transform: rotateY(180deg); }
+.etq { position: absolute; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--negro); background: var(--oro); padding: 4px 9px; font-weight: 600; opacity: 0; transition: opacity .4s; pointer-events: none; white-space: nowrap; z-index: 5; }
+.libro.abierto .etq { opacity: 1; transition-delay: 1.2s; }
+.libro .etq.cerrada { opacity: 1; transition-delay: 0s; }
+.libro.abierto .etq.cerrada { opacity: 0; transition-delay: 0s; }
+.botones { display: flex; gap: 10px; margin-top: 26px; flex-wrap: wrap; justify-content: center; }
+button.b { font: 600 14px Inter; letter-spacing: .08em; text-transform: uppercase; background: var(--oro); color: var(--negro); border: 0; padding: 12px 22px; cursor: pointer; }
+button.b.sec { background: transparent; color: var(--txt); border: 1px solid rgba(255,255,255,.25); }
+button.b.sec.on { border-color: var(--oro); color: var(--oro); }
+.nota-escena { margin-top: 14px; font-size: 14px; color: var(--gris); text-align: center; max-width: 640px; }
+
+/* piezas */
+.piezas { display: grid; gap: 28px; margin-top: 34px; }
+.p2 { grid-template-columns: repeat(2, 1fr); }
+.p4 { grid-template-columns: repeat(4, 1fr); }
+figure { background: var(--n2); border: 1px solid rgba(255,255,255,.07); padding: 16px; display: flex; flex-direction: column; }
+figure .marco { background: var(--n3); display: flex; justify-content: center; align-items: center; padding: 18px; }
+figure img { max-width: 100%; display: block; box-shadow: 0 10px 28px rgba(0,0,0,.55); cursor: zoom-in; }
+figcaption { margin-top: 14px; }
+figcaption b { font-family: JF; font-size: 22px; text-transform: uppercase; display: block; line-height: 1.05; }
+figcaption .donde { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--oro); font-weight: 600; margin: 4px 0 8px; display: block; }
+figcaption p { font-size: 15px; color: #c4c0b7; }
+figcaption ul { margin: 8px 0 0 18px; font-size: 14px; color: #c4c0b7; }
+.pasos-carpeta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 34px; counter-reset: c; }
+
+/* esquema */
+.esquema { margin-top: 40px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px; align-items: center; }
+.esq { position: relative; aspect-ratio: 18/12; background: var(--n3); border: 1px solid rgba(255,255,255,.1); }
+.esq .izq, .esq .der { position: absolute; top: 6%; bottom: 6%; width: 44%; border: 2px solid rgba(255,255,255,.55); }
+.esq .izq { left: 5%; background: rgba(241,237,228,.08); }
+.esq .der { right: 5%; background: rgba(255,255,255,.04); }
+.esq .bol { position: absolute; left: -2px; right: -2px; bottom: -2px; height: 34%; background: rgba(201,163,78,.25); border: 2px solid var(--oro); }
+.esq .hoja { position: absolute; left: 6%; right: 6%; border: 1.5px dashed rgba(255,255,255,.7); background: rgba(255,255,255,.06); }
+.esq .tj { position: absolute; right: 8%; bottom: 10%; width: 34%; height: 15%; border: 1.5px solid #fff; background: rgba(255,255,255,.18); transform: rotate(-3deg); }
+.esq .lb { position: absolute; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--txt); background: var(--negro); padding: 2px 6px; white-space: nowrap; }
+.esq .lb.o { color: var(--negro); background: var(--oro); }
+.leyenda li { list-style: none; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 15px; color: #cfcbc2; }
+.leyenda b { color: var(--txt); }
+
+/* tabla imprenta */
+table { width: 100%; border-collapse: collapse; margin-top: 30px; font-size: 15px; }
+th { text-align: left; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--oro); font-weight: 600; padding: 10px 12px; border-bottom: 1px solid var(--oro); }
+td { padding: 14px 12px; border-bottom: 1px solid rgba(255,255,255,.08); vertical-align: top; color: #d6d2c9; }
+td b { color: var(--txt); }
+.tabla { overflow-x: auto; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.chip { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; padding: 4px 9px; border: 1px solid rgba(255,255,255,.25); color: #cfcbc2; }
+.chip.ok { border-color: var(--oro); color: var(--oro); }
+.falta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 30px; }
+.falta div { background: var(--n2); border-left: 3px solid var(--oro); padding: 18px; }
+.falta b { font-family: JF; font-size: 20px; text-transform: uppercase; display: block; margin-bottom: 6px; line-height: 1.05; }
+.falta p { font-size: 14px; color: #c4c0b7; }
+.pend { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+.pend div { border: 1px dashed rgba(255,255,255,.25); padding: 18px; min-height: 120px; }
+.pend b { font-family: JF; font-size: 20px; text-transform: uppercase; display: block; }
+.pend span { font-size: 14px; color: var(--gris); }
+footer { padding: 40px 0 60px; color: var(--gris); font-size: 13px; border-top: 1px solid rgba(255,255,255,.07); }
+
+/* visor */
+#visor { position: fixed; inset: 0; background: rgba(0,0,0,.93); display: none; align-items: center; justify-content: center; z-index: 50; cursor: zoom-out; padding: 20px; }
+#visor.on { display: flex; }
+#visor img { max-width: 96vw; max-height: 94vh; box-shadow: 0 10px 40px rgba(0,0,0,.8); }
+
+@media (max-width: 900px) {
+  .kit, .p4, .pasos-carpeta { grid-template-columns: repeat(2, 1fr); }
+  .esquema, .falta, .pend { grid-template-columns: 1fr; }
+  .libro { --w: 44vw; }
+  .etq { font-size: 9px; letter-spacing: .05em; padding: 3px 6px; white-space: normal; max-width: calc(var(--w) - 16px); }
+}
+@media (max-width: 560px) {
+  .p2 { grid-template-columns: 1fr; }
+  .kit .mini { height: 150px; } .kit .mini img { max-height: 135px; }
+  header.top nav { display: none; }
+}
+</style></head>
+<body>
+<header class="top"><div class="wrap"><b>Kit impreso <span class="it">Colombia</span></b>
+  <nav><a href="#kit">El kit</a><a href="#carpeta">1 · Carpeta</a><a href="#fichas">2 · Fichas</a><a href="#jte">3 · Folleto JTE</a><a href="#tarjeta">4 · Tarjeta</a><a href="#imprenta">Imprenta</a><a href="#falta">Lo que falta</a></nav></div></header>
+
+<div class="wrap hero">
+  <div class="ceja">Material impreso para Daniel Mejía · Medellín</div>
+  <h1 class="jf">Cuatro piezas, <span class="it">un solo kit</span></h1>
+  <p>Daniel entrega a cada familia <b>una carpeta</b>. Dentro de la carpeta hay un <b>bolsillo</b> con <b>una ficha por programa</b>, el <b>folleto JTE</b> y su <b>tarjeta</b>. Aquí se ve cada pieza por separado, en el orden en que la familia las va descubriendo.</p>
+</div>
+
+<section id="kit"><div class="wrap">
+  <div class="ceja">El kit de un vistazo</div>
+  <h2 class="jf">Qué lleva <span class="it">la familia a casa</span></h2>
+  <div class="kit">
+    <a href="#carpeta"><div class="mini"><img src="img/panel_portada.jpg?v=09dic2" alt=""></div><b><span class="num">1</span>La carpeta</b><small>9 × 12 in cerrada · con bolsillo</small><span>Es el "envoltorio". Por fuera presenta la marca; por dentro, el menú de programas y el bolsillo.</span></a>
+    <a href="#fichas"><div class="mini"><img src="img/ficha_frente.jpg?v=09dic2" alt=""></div><b><span class="num">2</span>Las fichas</b><small>Hoja carta · 2 caras · una por programa</small><span>Van sueltas dentro del bolsillo. Daniel mete solo las que le interesan a esa familia.</span></a>
+    <a href="#jte"><div class="mini"><img src="img/jte_1.jpg?v=09dic2" alt=""></div><b><span class="num">3</span>Folleto JTE</b><small>Díptico · 4 páginas carta</small><span>El folleto que ya existía, con los datos de Daniel. Funciona como la ficha del programa 02.</span></a>
+    <a href="#tarjeta"><div class="mini"><img src="img/tarjeta_frente.jpg?v=09dic2" alt=""></div><b><span class="num">4</span>La tarjeta</b><small>9 × 5 cm · 2 caras</small><span>Va encajada en la ranura del bolsillo y Daniel también la usa sola.</span></a>
+  </div>
+  <div class="flujo"><span>La familia recibe la carpeta</span><i>→</i><span>La abre: ve los 5 programas</span><i>→</i><span>Saca las fichas del bolsillo</span><i>→</i><span>Escanea el QR o escribe a Daniel</span></div>
+</div></section>
+
+<section id="carpeta"><div class="wrap">
+  <div class="ceja">Pieza 1 · La carpeta</div>
+  <h2 class="jf">Ábrela <span class="it">como la familia</span></h2>
+  <p class="lead">Es una carpeta de cartulina doblada por la mitad, como un libro, con un <b>bolsillo pegado</b> en el panel derecho de adentro. Toca el botón para abrirla.</p>
+  <div class="escena">
+    <div class="libro" id="libro">
+      <div class="base" id="base" style="background-image:url(img/panel_derecha_con_fichas.jpg?v=09dic2)"></div>
+      <div class="tapa"><div class="cara frente" style="background-image:url(img/panel_portada.jpg?v=09dic2)"></div><div class="cara dorso" style="background-image:url(img/panel_solapa.jpg?v=09dic2)"></div></div>
+      <span class="etq cerrada" style="left:calc(var(--w) + 10px); top:10px">Cerrada: la portada</span>
+      <span class="etq" style="left:10px; top:10px">Solapa izquierda</span>
+      <span class="etq" style="left:calc(var(--w) + 10px); top:10px">Panel derecho con bolsillo</span>
+    </div>
+    <div class="botones"><button class="b" id="btnAbrir">Abrir la carpeta</button><button class="b sec on" id="btnCon">Con fichas</button><button class="b sec" id="btnSin">Bolsillo vacío</button></div>
+    <p class="nota-escena">Con "Bolsillo vacío" se ve lo que va impreso en el cartón; con "Con fichas", cómo se ve ya armada, con las hojas asomando y la tarjeta en su ranura.</p>
+  </div>
+
+  <div class="esquema">
+    <div class="esq">
+      <div class="izq"><span class="lb" style="left:8px;top:8px">Solapa izquierda</span></div>
+      <div class="der">
+        <div class="hoja" style="top:5%;height:80%"></div><div class="hoja" style="top:12%;height:73%"></div><div class="hoja" style="top:19%;height:66%"></div>
+        <span class="lb" style="left:12%;top:24%">Fichas tamaño carta</span>
+        <div class="bol"><span class="lb o" style="left:6px;bottom:6px">Bolsillo</span></div>
+        <div class="tj"></div><span class="lb" style="right:6%;bottom:27%">Ranura tarjeta</span>
+      </div>
+      <span class="lb" style="left:46%;bottom:1%">Doblez</span>
+    </div>
+    <ul class="leyenda">
+      <li><b>Tamaño:</b> cerrada mide 9 × 12 in (22,9 × 30,5 cm), un poco más grande que una hoja carta, para que las fichas quepan sin doblarse.</li>
+      <li><b>Bolsillo:</b> aleta de unos 10 cm pegada abajo, en el panel derecho. Ahí van las fichas y el folleto JTE.</li>
+      <li><b>Ranura:</b> dos cortes en diagonal en el bolsillo para encajar la tarjeta de Daniel.</li>
+      <li><b>Se imprime de los dos lados:</b> afuera (contraportada + portada) y adentro (solapa + panel derecho).</li>
+    </ul>
+  </div>
+
+  <div class="pasos-carpeta">
+    <figure><div class="marco"><img class="zoom " src="img/panel_portada.jpg?v=09dic2" alt="Portada" loading="lazy"></div><figcaption><b>Portada</b><span class="donde">Afuera · lo primero que se ve</span><p>Foto del equipo de Residency, los logos de Juventus Training Camps y Juventus Residency, y el mensaje "Tu camino empieza aquí".</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/panel_contra.jpg?v=09dic2" alt="Contraportada" loading="lazy"></div><figcaption><b>Contraportada</b><span class="donde">Afuera · parte de atrás</span><p>Quiénes somos, 4 cifras grandes, fotos y el contacto de Daniel en Colombia.</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/panel_solapa.jpg?v=09dic2" alt="Solapa interior" loading="lazy"></div><figcaption><b>Solapa izquierda</b><span class="donde">Adentro · al abrir, a la izquierda</span><p>"Elige tu camino": el menú de los 5 programas, cada uno con su número de ficha.</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/panel_derecha_vacia.jpg?v=09dic2" alt="Panel derecho con bolsillo vacío" loading="lazy"></div><figcaption><b>Panel derecho</b><span class="donde">Adentro · a la derecha, con el bolsillo</span><p>Lo que va impreso en el cartón. Las fichas y la tarjeta van metidas en el bolsillo.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="fichas"><div class="wrap">
+  <div class="ceja">Pieza 2 · Las fichas</div>
+  <h2 class="jf">Una hoja <span class="it">por programa</span></h2>
+  <p class="lead">Cada programa tiene su propia hoja tamaño carta, impresa por los dos lados y con su QR. Daniel arma cada carpeta según la familia: a una le mete Residency y Scouting; a otra, JTE y Torneos. Si cambia un dato, se reimprime solo esa ficha.</p>
+  <div class="piezas p2">
+    <figure><div class="marco"><img class="zoom " src="img/ficha_frente.jpg?v=09dic2" alt="Ficha Residency frente" loading="lazy"></div><figcaption><b>Ficha 01 · Residency · frente</b><span class="donde">Lista como maqueta</span><p>Qué es el programa, edades (13–18), sede en Italia y las 3 opciones: año académico, semestre y estancia corta. Abajo, un día en Residency.</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/ficha_reverso.jpg?v=09dic2" alt="Ficha Residency reverso" loading="lazy"></div><figcaption><b>Ficha 01 · Residency · reverso</b><span class="donde">Lista como maqueta</span><p>Desarrollo dentro y fuera de la cancha, fotos del campus, clubes y universidades a los que han llegado sus jugadores, y el cierre con Daniel + QR a jresidency.com.</p></figcaption></figure>
+  </div>
+  <div class="pend">
+    <div><b>Ficha 03 · Torneos</b><span>Por diseñar. Falta saber cuáles son los torneos en Italia.</span><div class="chips"><span class="chip">Miami Classic</span><span class="chip">Legends Cup</span><span class="chip">Clash</span><span class="chip">Champions Cup</span></div></div>
+    <div><b>Ficha 04 · Inter Miami</b><span>Por diseñar. Primero hay que confirmar qué se puede decir y si se puede usar su marca.</span></div>
+    <div><b>Ficha 05 · Scouting universitario</b><span>Por diseñar. Falta definir con Christian qué se ofrece exactamente.</span></div>
+  </div>
+</div></section>
+
+<section id="jte"><div class="wrap">
+  <div class="ceja">Pieza 3 · Folleto JTE (ficha 02)</div>
+  <h2 class="jf">El folleto <span class="it">que ya existía</span></h2>
+  <p class="lead">Es el folleto de la Juventus Training Experience en español, ahora con los datos de Daniel. Es un pliego de 11 × 17 in doblado por la mitad: quedan 4 páginas tamaño carta, que van en el bolsillo como la ficha del programa 02. Cambios: "Habla con Daniel", la etiqueta <b>Semana Santa</b> en la fecha del 21–27 de marzo, un QR propio de Medellín y un solo dorado.</p>
+  <div class="piezas p4">
+    <figure><div class="marco"><img class="zoom " src="img/jte_1.jpg?v=09dic2" alt="JTE página 1" loading="lazy"></div><figcaption><b>Pág. 1 · Portada</b><p>Primer equipo y las dos semanas: Semana Santa y semana 2.</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/jte_2.jpg?v=09dic2" alt="JTE página 2" loading="lazy"></div><figcaption><b>Pág. 2 · Adentro</b><p>La experiencia y las cifras de la semana.</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/jte_3.jpg?v=09dic2" alt="JTE página 3" loading="lazy"></div><figcaption><b>Pág. 3 · Adentro</b><p>Todo incluido y la semana día por día.</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/jte_4.jpg?v=09dic2" alt="JTE página 4" loading="lazy"></div><figcaption><b>Pág. 4 · Contraportada</b><p>Reserva en 3 pasos, QR y contacto de Daniel.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="tarjeta"><div class="wrap">
+  <div class="ceja">Pieza 4 · La tarjeta</div>
+  <h2 class="jf">La tarjeta <span class="it">de Daniel</span></h2>
+  <p class="lead">Tamaño estándar en Colombia (9 × 5 cm), impresa por los dos lados. Va en la ranura del bolsillo y Daniel también la reparte sola. El cargo ("Representante en Colombia") es provisional.</p>
+  <div class="piezas p2">
+    <figure><div class="marco"><img class="zoom " src="img/tarjeta_frente.jpg?v=09dic2" alt="Tarjeta frente" loading="lazy"></div><figcaption><b>Frente</b><p>Logo de Juventus Residency, nombre y cargo.</p></figcaption></figure>
+    <figure><div class="marco"><img class="zoom " src="img/tarjeta_reverso.jpg?v=09dic2" alt="Tarjeta reverso" loading="lazy"></div><figcaption><b>Reverso</b><p>Contacto (correo y teléfono, pendientes), Instagram, la web y la lista de programas.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="imprenta"><div class="wrap">
+  <div class="ceja">Para cotizar con el impresor</div>
+  <h2 class="jf">Qué se le pide <span class="it">a la imprenta</span></h2>
+  <p class="lead">Sugerencia de partida para pedir precio. El impresor confirma medidas y troquel, y conviene pedir dos cantidades para comparar digital contra offset.</p>
+  <div class="tabla"><table>
+    <tr><th>Pieza</th><th>Tamaño</th><th>Papel sugerido</th><th>Acabado</th><th>Cantidades a cotizar</th></tr>
+    <tr><td><b>Carpeta</b></td><td>9 × 12 in cerrada (22,9 × 30,5 cm), con bolsillo de ~10 cm</td><td>Propalcote 300 g</td><td>Troquel con bolsillo y ranura para tarjeta · plastificado mate por fuera</td><td>300 y 1.000</td></tr>
+    <tr><td><b>Fichas</b></td><td>Carta (21,6 × 27,9 cm), 2 caras</td><td>Propalcote 150 g</td><td>Sin acabado</td><td>Por ficha: 300 y 1.000</td></tr>
+    <tr><td><b>Folleto JTE</b></td><td>Tabloide 27,9 × 43,2 cm doblado a carta (4 páginas)</td><td>Propalcote 150–200 g</td><td>Doblez con hendido si va en 200 g</td><td>300 y 1.000</td></tr>
+    <tr><td><b>Tarjeta</b></td><td>9 × 5 cm, 2 caras</td><td>Propalcote 300 g</td><td>Plastificado mate</td><td>500 y 1.000</td></tr>
+  </table></div>
+  <div class="chips" style="margin-top:16px"><span class="chip ok">Archivos en CMYK</span><span class="chip ok">Sangrado 3 mm</span><span class="chip ok">Prueba de color impresa antes del tiraje</span><span class="chip ok">Dorado Juventus #C9A34E mate</span></div>
+</div></section>
+
+<section id="falta"><div class="wrap">
+  <div class="ceja">Antes de imprimir</div>
+  <h2 class="jf">Lo que <span class="it">falta</span></h2>
+  <div class="falta">
+    <div><b>Datos de Daniel</b><p>Correo y teléfono (hoy dicen "por confirmar"), y el cargo definitivo para la tarjeta.</p></div>
+    <div><b>Cifras</b><p>Confirmar con Christian las 4 cifras de la contraportada: 1.600+, 1.500+, 1.000+ y 330.</p></div>
+    <div><b>Fichas 03 a 05</b><p>La información de Torneos en Italia, de Inter Miami y del Scouting universitario.</p></div>
+    <div><b>Visto bueno de marca</b><p>El uso de Juventus en Colombia y de la marca Inter Miami en un impreso.</p></div>
+    <div><b>Troquel del impresor</b><p>Las medidas exactas de su carpeta con bolsillo, para armar el archivo final.</p></div>
+    <div><b>Aprobación de Daniel</b><p>Con esta maqueta aprobada se preparan los archivos de imprenta.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Maqueta de propuesta · 9 de diciembre de 2026 · No es el archivo final de imprenta.</div></footer>
+
+<div id="visor"><img alt=""></div>
+<script>
+const libro = document.getElementById('libro'), base = document.getElementById('base'), bA = document.getElementById('btnAbrir');
+bA.onclick = () => { const ab = libro.classList.toggle('abierto'); bA.textContent = ab ? 'Cerrar la carpeta' : 'Abrir la carpeta'; };
+const bC = document.getElementById('btnCon'), bS = document.getElementById('btnSin');
+function bolsillo(con) { base.style.backgroundImage = 'url(img/panel_derecha_' + (con ? 'con_fichas' : 'vacia') + '.jpg?v=09dic2)'; bC.classList.toggle('on', con); bS.classList.toggle('on', !con);
+  if (!libro.classList.contains('abierto')) { libro.classList.add('abierto'); bA.textContent = 'Cerrar la carpeta'; } }
+bC.onclick = () => bolsillo(true); bS.onclick = () => bolsillo(false);
+new Image().src = 'img/panel_derecha_vacia.jpg?v=09dic2';
+const visor = document.getElementById('visor'), vi = visor.querySelector('img');
+document.querySelectorAll('img.zoom').forEach(i => i.onclick = () => { vi.src = i.src; visor.classList.add('on'); });
+visor.onclick = () => visor.classList.remove('on');
+document.addEventListener('keydown', e => { if (e.key === 'Escape') visor.classList.remove('on'); });
+</script>
+</body></html>
